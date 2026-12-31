@@ -1,0 +1,36 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Acid Welded Frame",
+    "Ingredients": [
+        {
+            "Item": "Desc_SulfuricAcid_C",
+            "Amount": 5000
+        },
+        {
+            "Item": "Desc_NitricAcid_C",
+            "Amount": 7500
+        },
+        {
+            "Item": "Desc_ModularFrameHeavy_C",
+            "Amount": 1
+        },
+        {
+            "Item": "Desc_AluminumIngot_C",
+            "Amount": 50
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_ModularFrameFused_C",
+            "Amount": 1
+        }
+    ],
+    "ManufacturingDuration": 30,
+    "ProducedIn": [
+        "Build_Blender"
+    ],
+    "UnlockedBy": [
+        "Schematic_PaulsRecipes"
+    ],
+    "RequireItemValidation": true
+}

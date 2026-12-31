@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+  "Name": "Pauls Recipes",
+  "Type": "Milestone",
+  "Tier": 1,
+  "VisualKit": "Icon",
+  "Category": "Pauls",
+  "Cost": [
+    {
+      "Item": "Desc_IronPlate",
+      "Amount": 1
+    }
+  ],
+  "Recipes": [
+    "Recipe_AutomatedJetpack",
+    "Recipe_AutomatedHoverPack",
+    "Recipe_Somersloop",
+    "Recipe_MercerSphere",
+    "Recipe_AcidWlededFrame",
+    "Recipe_PaulsIonizedFuel",
+    "Recipe_SAMPowder"
+  ]
+}

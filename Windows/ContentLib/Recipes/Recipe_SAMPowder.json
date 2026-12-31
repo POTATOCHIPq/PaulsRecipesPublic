@@ -1,0 +1,32 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "SAM Powder",
+    "Ingredients": [
+        {
+            "Item": "Desc_SAMIngot_C",
+            "Amount": 15
+        },
+        {
+            "item": "Desc_GunpowderMK2_C",
+            "Amount": 15
+        },
+        {
+            "Item": "Desc_HeavyOilResidue_C",
+            "Amount": 20000
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_SAMPowder",
+            "Amount": 1
+        }
+    ],
+    "ManufacturingDuration": 30,
+    "ProducedIn": [
+        "Build_Blender"
+    ],
+    "UnlockedBy": [
+        "Schematic_PaulsRecipes"
+    ],
+    "RequireItemValidation": true
+}

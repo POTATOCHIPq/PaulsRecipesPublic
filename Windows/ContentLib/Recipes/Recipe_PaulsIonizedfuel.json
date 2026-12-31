@@ -1,0 +1,30 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "PIonizedFuel",
+    "Ingredients": [
+        {
+            "Item": "Desc_RocketFuel",
+            "Amount": 25000
+        },
+        
+        {
+            "Item": "Desc_CrystalShard",
+            "Amount": 1
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_IonizedFuel",
+            "Amount": 25000
+        }
+    ],
+    "ManufacturingDuration": 6.25
+    ,
+    "ProducedIn": [
+        "Build_OilRefinery"
+    ],
+    "UnlockedBy": [
+        "Schematic_PaulsRecipes"
+    ],
+    "RequireItemValidation": true
+}
