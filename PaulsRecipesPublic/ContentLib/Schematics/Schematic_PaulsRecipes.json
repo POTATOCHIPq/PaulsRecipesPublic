@@ -12,13 +12,12 @@
     }
   ],
   "Recipes": [
-    "Recipe_CheapRocketFuel",
     "Recipe_AutomatedJetpack",
     "Recipe_AutomatedHoverPack",
     "Recipe_Somersloop",
     "Recipe_MercerSphere",
     "Recipe_AcidWlededFrame",
     "Recipe_PaulsIonizedFuel",
-    "Recipe_P-SyntheticQuartz"
+    "Recipe_SAMPowder"
   ]
 }
