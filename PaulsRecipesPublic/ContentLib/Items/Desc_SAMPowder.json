@@ -1,9 +1,0 @@
-{
-  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Item.json",
-  "Name": "SAM Powder",
-  "VisualKit": "Desc_GunpowderMK2_C",
-  "Form": "Solid",
-  "Description": "A Dissolved Powdered Form of SAM",
-  "Category": "Cat_Other",
-  "ResourceSinkPoints": "15600"
-}
