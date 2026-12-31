@@ -1,0 +1,38 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Mercer Sphere",
+    "Ingredients": [
+        {
+            "Item": "Desc_SAMFluctuator_C",
+            "Amount": 30
+        },
+        {
+            "Item": "Desc_SingularityCell_C",
+            "Amount": 1
+        },
+        {
+            "Item": "Desc_QuantumEnergy_C",
+            "Amount": 10000
+        },
+        {
+            "Item": "Desc_PackagedOilResidue_C",
+            "Amount": 30
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_WAT2_C",
+            "Amount": 1
+        }
+    ],
+    "ManufacturingDuration": 60,
+    "ProducedIn": [
+        "Build_QuantumEncoder"
+    ],
+    "UnlockedBy": [
+        "Schematic_PaulsRecipes"
+    ],
+    "RequireItemValidation": true,
+    "OverrideCategory": "Quantum Technology",
+    "VariablePowerConsumptionFactor": 10000
+}
